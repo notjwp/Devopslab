@@ -1,1 +1,4 @@
 This is demo text for pushing repo.
+*
+*
+This is demo text for pulling repo.
